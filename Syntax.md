@@ -37,3 +37,8 @@ end
 var myvariable = "This is a variable!"
 # Now, you can reference your variable later
 ```
+
+### Lambda function
+```basic
+func ExclamationMarkIfy(something) -> something + "!"
+```
