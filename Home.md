@@ -2,3 +2,5 @@ pHlang was originally a fun development project started one Saturday morning at 
 
  - [Hello, World!](https://github.com/HENRYMARTIN5/PhLang/wiki/Hello,-World!)
  - [Builtins](https://github.com/HENRYMARTIN5/PhLang/wiki/Builtins)
+ - [Contributing](https://github.com/HENRYMARTIN5/PhLang/wiki/Contributing)
+ - [Syntax Guide](https://github.com/HENRYMARTIN5/PhLang/wiki/Syntax)
