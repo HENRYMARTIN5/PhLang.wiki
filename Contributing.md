@@ -36,4 +36,4 @@ def execute_greet(self, exec_ctx):
 execute_print.arg_names = ['name']
 ```
 
-Done! If you have any questions about how pHLang works, shoot me a friend request: `Henrysjm#1827`.
+Done! If you have any questions about how pHLang works, make an issue.
