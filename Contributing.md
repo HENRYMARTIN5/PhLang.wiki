@@ -6,3 +6,4 @@ This document contains multiple guides, the following is a list:
 
 * [Adding a builtin function]()
 
+# Adding a builtin function
