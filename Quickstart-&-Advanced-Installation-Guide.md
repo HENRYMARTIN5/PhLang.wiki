@@ -37,7 +37,7 @@ Congrats! You just built pHLang for your operating system!
 2. Run `python3 shell.py`
 3. Enjoy!
 
-To see guides on contributing to this project, see [Contributing]()
+To see guides on contributing to this project, see [Contributing](https://github.com/HENRYMARTIN5/PhLang/wiki/Contributing)
 
 Congrats! You just set up a development environment for pHLang!
 
