@@ -22,3 +22,5 @@ The following is a list of builtin functions and objects:
  - `py(<String>)` - Shortened version of `python(<String>)`
  - `py_import(<String>)` - Imports a python module for usage in `python(<String>)`
  - `readfile(<String>)` - Reads a given filename and returns the text.
+ - `math_<function>(<Params>)` - Performs the corresponding math function using the `math` module in python. (Lots of builtins were defined under this naming scheme, and as such I cannot document them here. If you would like to see them, check the source code.)
+ - `import(<String>)` - Runs the code contained in a package, found in your install directory, underneath the `packages` folder. New packages can be installed using `phlang install <package name>`
