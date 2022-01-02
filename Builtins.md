@@ -24,3 +24,6 @@ The following is a list of builtin functions and objects:
  - `readfile(<String>)` - Reads a given filename and returns the text.
  - `math_<function>(<Params>)` - Performs the corresponding math function using the `math` module in python. (Lots of builtins were defined under this naming scheme, and as such I cannot document them here. If you would like to see them, check the source code.)
  - `import(<String>)` - Runs the code contained in a package, found in your install directory, underneath the `packages` folder. New packages can be installed using `phlang install <package name>`
+ - `delay(<Number>)` - Delays the given number of seconds before returning `Number.Null`
+### THIS WIKI PAGE IS INCOMPLETE!
+To find a full list of all the builtins, check line `2635` for all builtins.
