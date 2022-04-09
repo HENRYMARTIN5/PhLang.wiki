@@ -1,7 +1,7 @@
 # Quickstart
 Go to the releases page (found [here](https://github.com/HENRYMARTIN5/PhLang/releases)) and download the latest version for your platform. If you are currently using MacOS, you will need to follow the Advanced Installation Guide (Found after this guide in this page) to install a development and contributing environment. Unzip the files you just downloaded to an empty folder anywhere. Then, edit your `PATH` environ variable and add an entry that points to the directory you just unzipped pHLang in. Apply the changes and open a command prompt / shell. Type in `phlang` for windows or `./phlang` for linux.
 
-Congrats! You have installed pHLang!
+Congrats! You have installed pHLang! Now, continue to the [Hello World Tutorial](https://github.com/HENRYMARTIN5/PhLang/wiki/Hello,-World!) to begin coding!
 
 # Advanced Installation / Development Environment
 
