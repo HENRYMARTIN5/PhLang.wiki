@@ -34,7 +34,7 @@ Congrats! You just built pHLang for your operating system!
 ## Option 2
 
 1. Open a terminal
-2. Run `python3 shell.py`
+2. Run `python3 phlang.py`
 3. Enjoy!
 
 To see guides on contributing to this project, see [Contributing](https://github.com/HENRYMARTIN5/PhLang/wiki/Contributing)
