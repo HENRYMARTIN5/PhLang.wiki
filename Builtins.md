@@ -4,7 +4,7 @@ The following is a list of builtin functions and objects:
  - `true` - Boolean for `true`
  - `math_pi` - Represents an approximation of Pi in the form of a float
  - `print(<String>)` - Prints a `String` to the console
- - `print_ret(<String>)` - Prints a `String` to the console using a return value **[Testing function, deprecated]**
+ - `print_ret(<String>)` - Returns the `String` that it is passed **[Testing function, deprecated]**
  - `input()` - Waits for a string to be written to the console and the enter key pressed
  - `input_int()` - Same as input, converts input to int afterwards
  - `clear()` - Clears the console
